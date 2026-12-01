@@ -64,9 +64,9 @@
 </div>
 
 ## <img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExY2pianBrZng3emxzN3RtejNydW5ua25jN3oxcjZobmYyY2s3YXI0dyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/cOfwtFobGCLJBU3DNn/giphy.gif" width="30" /> My personal project:
-- **[AstraTerm](https://github.com/tzzjokerzzt/astraterm)
-- **[Omarchy Control Center](https://github.com/tzzjokerzzt/omarchy-control-center)
-- **[Netra](https://github.com/tzzjokerzzt/netra)
+- [AstraTerm](https://github.com/tzzjokerzzt/astraterm)
+- [Omarchy Control Center](https://github.com/tzzjokerzzt/omarchy-control-center)
+- [Netra](https://github.com/tzzjokerzzt/netra)
 
 <!-- <p align="center" > 
   <a href="https://skillicons.dev" target="_blank" >
